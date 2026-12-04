@@ -4,7 +4,7 @@ import { whatsappLink } from '../config';
 import { useActiveSection } from '../hooks';
 import { WhatsAppIcon } from './Icons';
 
-const IDS = ['pudins', 'bombons', 'guirlanda', 'como-pedir'];
+const IDS = ['pudins', 'bolos', 'bombons', 'guirlanda', 'como-pedir'];
 
 export default function Header({ solid }: { solid: boolean }) {
   const active = useActiveSection(IDS);
@@ -17,7 +17,7 @@ export default function Header({ solid }: { solid: boolean }) {
           <img className="lg-m" src={monograma} alt="Pradô" />
         </a>
         <nav aria-label="Seções">
-          {link('pudins', 'Pudins')}{link('bombons', 'Bombons')}{link('guirlanda', 'Guirlanda')}
+          {link('pudins', 'Pudins')}{link('bolos', 'Bolos')}{link('bombons', 'Bombons')}{link('guirlanda', 'Guirlanda')}
           <a className="btn hide-m" href="#pudins">Fazer meu pedido</a>
         </nav>
       </header>

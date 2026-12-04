@@ -5,7 +5,7 @@ import { daysToChristmas, useParallax } from '../hooks';
 import { burst, Sprinkles, Up } from './ui';
 
 const TITLE = 'Natal tem gosto de carinho.'.split(' ');
-const STRIP = ['PUDINS', 'BOMBONS', 'GUIRLANDA', 'FEITO À MÃO'];
+const STRIP = ['PUDINS', 'BOLOS', 'BOMBONS', 'GUIRLANDA', 'FEITO À MÃO'];
 
 export default function Hero() {
   const bg = useRef<HTMLImageElement>(null);
@@ -18,7 +18,7 @@ export default function Hero() {
       <div className="hero-c">
         <Up className="pill">Cardápio de Natal</Up>
         <h1>{TITLE.map((w, i) => <span key={i} className="w" style={{ animationDelay: `${0.2 + i * 0.13}s` }}>{w}</span>)}</h1>
-        <Up as="p" delay={0.5}>Pudins, bombons e uma guirlanda, feitos à mão para a sua mesa ficar completa.</Up>
+        <Up as="p" delay={0.5}>Pudins, bolos, bombons e uma guirlanda, feitos à mão para a sua mesa ficar completa.</Up>
         {days !== null && (
           <Up className="cd" delay={0.6}>
             <b>{days === 0 ? 'Hoje é Natal!' : days}</b>{days === 0 ? ' Feliz Natal 🎄' : days === 1 ? ' dia para o Natal' : ' dias para o Natal'}

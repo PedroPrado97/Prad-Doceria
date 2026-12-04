@@ -60,6 +60,33 @@ export function Pudins({ onOpen }: OpenProps) {
   );
 }
 
+export function Bolos({ onOpen }: OpenProps) {
+  const p = P.rv;
+  return (
+    <section className="sec pk" id="bolos">
+      <i className="blob b2" />
+      <Sparkle style={{ right: '9%', top: '14%' }} /><Sparkle style={{ left: '7%', bottom: '14%', animationDelay: '-1.4s' }} />
+      <div className="wrap">
+        <div className="hd">
+          <Up as="h2" className="big">Bolos</Up>
+          <Up as="p" className="sub">Para adoçar a ceia.</Up>
+        </div>
+        <Up as="button" className="bolo" onClick={() => onOpen('rv')} aria-label={`Ver detalhes de ${p.name}`}>
+          <Photo className="bph" src={p.image} alt="Bolo red velvet com rosetas de creme e morangos" />
+          <div className="bt">
+            <span className="pill sm">Bolo piscina</span>
+            <h3>Red <i>Velvet</i></h3>
+            <div className="mt">{p.serving}</div>
+            <p>{p.description}</p>
+            <Price v={p.price} />
+            <span className="btn dark">Escolher ↗</span>
+          </div>
+        </Up>
+      </div>
+    </section>
+  );
+}
+
 export function Bombons({ onOpen }: OpenProps) {
   return (
     <section className="sec red scal" id="bombons">

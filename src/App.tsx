@@ -6,7 +6,7 @@ import { CartBar, CartDrawer } from './components/CartDrawer';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import ProductModal from './components/ProductModal';
-import { Bombons, Footer, Guirlanda, HowToOrder, Pudins } from './components/Sections';
+import { Bolos, Bombons, Footer, Guirlanda, HowToOrder, Pudins } from './components/Sections';
 
 export default function App() {
   const [open, setOpen] = useState<ProductId | null>(null);
@@ -20,6 +20,7 @@ export default function App() {
       <main id="topo">
         <Hero />
         <Pudins onOpen={setOpen} />
+        <Bolos onOpen={setOpen} />
         <Bombons onOpen={setOpen} />
         <Guirlanda onOpen={setOpen} />
         <HowToOrder />

@@ -3,8 +3,9 @@ import pudimG from './assets/pudim-g.jpg';
 import bombomUva from './assets/bombom-uva.jpg';
 import bombomMorango from './assets/bombom-morango.jpg';
 import guirlanda from './assets/guirlanda.jpg';
+import boloRedVelvet from './assets/bolo-red-velvet.jpg';
 
-export type ProductId = 'pp' | 'pg' | 'bu' | 'bm' | 'gu';
+export type ProductId = 'pp' | 'pg' | 'rv' | 'bu' | 'bm' | 'gu';
 
 export interface Product {
   id: ProductId;
@@ -26,6 +27,9 @@ export const PRODUCTS: Record<ProductId, Product> = {
   pg: { id: 'pg', name: 'Pudim G', group: 'pudim', image: pudimG, price: 70, serving: '20 porções',
     description: 'Pudim com calda de caramelo dourada, no tamanho ideal para uma mesa cheia.',
     details: ['20 porções', 'Calda de caramelo'] },
+  rv: { id: 'rv', name: 'Bolo Red Velvet', image: boloRedVelvet, price: 75, serving: '24 cm',
+    description: 'Bolo piscina de red velvet com rosetas de creme e morangos por cima, para adoçar a ceia.',
+    details: ['Bolo piscina', 'Red velvet', '24 cm', 'Rosetas de creme e morangos'] },
   bu: { id: 'bu', name: 'Bombom de Uva', image: bombomUva, price: 80,
     description: 'Camadas de creme branco com cobertura de chocolate granulado, contornada por uvas verdes.',
     details: ['Creme branco', 'Chocolate granulado', 'Uvas verdes'] },
